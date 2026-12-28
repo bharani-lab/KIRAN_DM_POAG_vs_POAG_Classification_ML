@@ -2,13 +2,11 @@
 ### External Validation, Feature Selection and SHAP Explainability
 
 ## Live Application
+Access the application here:
 
-**Access the interactive machine learning application:**
+https://kirandmpoagvspoagclassificationml-gdp2aerthe3r5hkoknya89.streamlit.app/
 
-[Launch DM+POAG Classification Application](YOUR_STREAMLIT_DEPLOYMENT_URL)
-
-The application accepts clinical and ophthalmic parameters and generates predictions to distinguish DM+POAG from DM-only participants.
-
+The application accepts clinical and ophthalmic input features and generates a model-based prediction for classification of diabetic patients with respect to POAG
 ---
 
 ## 1. Project Overview
