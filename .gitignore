@@ -1,0 +1,91 @@
+
+# ==================================================
+# Python cache and compiled files
+# ==================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ==================================================
+# Jupyter Notebook
+# ==================================================
+.ipynb_checkpoints/
+
+# ==================================================
+# Python environments
+# ==================================================
+.venv/
+venv/
+env/
+
+# ==================================================
+# Sensitive configuration and credentials
+# ==================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# ==================================================
+# Patient data and biological sequencing files
+# ==================================================
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.sam
+*.cram
+*.vcf
+*.vcf.gz
+*.gvcf
+*.gvcf.gz
+*.bed
+*.bim
+*.fam
+*.ped
+
+# ==================================================
+# Model artifacts - ignore by default
+# Publish only after institutional approval
+# ==================================================
+*.joblib
+*.pkl
+*.pickle
+*.sav
+*.h5
+*.keras
+
+# ==================================================
+# Patient-level predictions and explainability
+# ==================================================
+*Patient*
+*patient*
+*Prediction_Status*
+*SHAP_Values*
+*False_Positive*
+*False_Negative*
+*Waterfall*
+
+# ==================================================
+# Temporary files and logs
+# ==================================================
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ==================================================
+# Local development files
+# ==================================================
+.vscode/
+.idea/
