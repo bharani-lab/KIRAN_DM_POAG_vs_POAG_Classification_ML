@@ -5,7 +5,9 @@ import joblib
 import pandas as pd
 import streamlit as st
 
-from preprocessing.feature_engineering import build_model_input
+from preprocessing.feature_engineering 
+
+import build_model_input
 
 import joblib
 import json
