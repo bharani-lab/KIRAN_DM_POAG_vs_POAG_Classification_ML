@@ -1,16 +1,18 @@
-import sys
-import importlib.util
+import json
+from pathlib import Path
+
+import joblib
+import pandas as pd
 import streamlit as st
 
-st.write("Python version:", sys.version)
-st.write("Joblib module:", importlib.util.find_spec("joblib"))
+from preprocessing.feature_engineering import build_model_input
 
 import joblib
 import json
 from pathlib import Path
 import pandas as pd
 
-from preprocessing.feature_engineering import build_model_input
+from preprocessing.feature_engineering import build_model_inpu
 
 # ---------------------------------------------------------------------
 # Paths and page configuration
