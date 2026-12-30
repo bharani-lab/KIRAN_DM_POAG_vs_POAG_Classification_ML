@@ -26,11 +26,11 @@ The project also incorporates SHAP-based explainability and a Streamlit applicat
 | Development cohort | 333 | Model development and internal evaluation |
 | Training cohort | 266 | Model training and cross-validation |
 | Internal test cohort | 67 | Internal model evaluation |
-| External validation cohort | 129 | Independent external evaluation |
+| External validation cohort | 117 | Independent external evaluation |
 
 The external validation cohort consisted of:
 
-- DM-only: 65 participants
+- DM-only: 53 participants
 - DM+POAG: 64 participants
 
 ### Target variable
@@ -69,18 +69,19 @@ Four machine-learning algorithms were evaluated:
 | Random Forest | 0.9223 |
 | XGBoost | 0.9170 |
 
+
 ## 4. External Validation Performance
 
-All four trained models were evaluated using the independent external validation cohort.
+All four trained models were evaluated using the independent external validation cohort (n = 117).
 
-| Algorithm | Accuracy | Sensitivity | Specificity | F1-score | ROC-AUC |
-|---|---:|---:|---:|---:|---:|
-| Logistic Regression | 92.25% | 87.50% | 96.92% | 0.9180 | 0.9906 |
-| SVM | 93.02% | 89.06% | 96.92% | 0.9268 | 0.9911 |
-| Random Forest | **96.12%** | **95.31%** | **96.92%** | **0.9606** | **0.9916** |
-| XGBoost | 92.25% | 85.94% | 98.46% | 0.9167 | 0.9781 |
+| Model | Accuracy | Sensitivity | Specificity | Precision | F1 | ROC-AUC | TN | FP | FN | TP |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Logistic Regression | 0.9231 | 0.8750 | 0.9811 | 0.9825 | 0.9256 | 0.9909 | 52 | 1 | 8 | 56 |
+| SVM | 0.9316 | 0.8906 | 0.9811 | 0.9828 | 0.9344 | 0.9915 | 52 | 1 | 7 | 57 |
+| **Random Forest** | **0.9658** | **0.9531** | **0.9811** | **0.9839** | **0.9683** | **0.9926** | **52** | **1** | **3** | **61** |
+| XGBoost | 0.9145 | 0.8594 | 0.9811 | 0.9821 | 0.9167 | 0.9767 | 52 | 1 | 9 | 55 |
 
-The Random Forest model achieved the highest external validation accuracy, sensitivity, F1-score and ROC-AUC among the evaluated algorithms.
+The Random Forest model achieved the highest external validation accuracy, sensitivity, precision, F1-score and ROC-AUC among the four evaluated algorithms.
 
 ## 5. External Validation — Confusion Matrix and ROC Curve
 
@@ -88,11 +89,11 @@ The final Random Forest model achieved the following classification results:
 
 | Actual / Predicted | DM-only (0) | DM+POAG (1) |
 |---|---:|---:|
-| DM-only (0) | 63 | 2 |
+| DM-only (0) | 52 | 1 |
 | DM+POAG (1) | 3 | 61 |
 
-- True Negative (TN): 63
-- False Positive (FP): 2
+- True Negative (TN): 52
+- False Positive (FP): 1
 - False Negative (FN): 3
 - True Positive (TP): 61
 
@@ -247,7 +248,7 @@ KIRAN_DM_POAG_vs_POAG_Classification_ML/
 
 ## 11. Conclusion
 
-The LASSO-selected Random Forest model demonstrated promising performance in distinguishing DM+POAG from DM-only participants in the independent external validation cohort, achieving **96.12% accuracy, 95.31% sensitivity, 96.92% specificity and an ROC-AUC of 0.9916**.
+The LASSO-selected Random Forest model demonstrated promising performance in distinguishing DM+POAG from DM-only participants in the independent external validation cohort, achieving **96.58% accuracy, 95.31% sensitivity, 98.11% specificity and an ROC-AUC of 0.9926**.
 
 SHAP-based explainability provides additional insight into the features contributing to overall model predictions.
 
